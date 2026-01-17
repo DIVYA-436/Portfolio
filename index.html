@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        
+        *{
+            margin: 0;
+            font-family:'Times New Roman', Times, serif;
+            color: white;
+        }
+        body{
+            text-align: center;
+            background-color: rgb(125, 40, 171);
+           background-image: radial-gradient(black);
+            background-position: fixed;
+
+        }
+        #h{
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-items: center;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            animation-name: fadeIn;
+    animation-duration: 2s;
+    animation-timing-function: cubic-bezier(0.42, 0, 1, 1);
+    animation-fill-mode: forwards;
+        }
+        @keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+         transform: scale(1.150);
+    }
+
+            }
+        
+        header{
+             color: whitesmoke;
+            width: 100%;
+           position: sticky;
+
+
+        }
+
+            header h1{
+            font-size: 60px;
+            color: white;
+            font-variant: small-caps;
+            letter-spacing: 0.5rem;
+            margin-bottom: 25px;
+            text-shadow: 0px 0px 8px ;
+            
+        }
+        h1::first-letter{
+           font-size: 65px;
+           color: blueviolet;
+        }
+        h1:hover{
+            transform: scale(1.050);
+        }
+        section{
+            padding: 60px;
+        }
+        
+        ul li{
+            display: inline-block;
+            list-style-type: none;
+        }
+        a{
+            text-decoration: none;
+            padding:15px;
+            color: white;
+        }
+        a:hover{
+            color: blueviolet;
+            box-shadow: 0px 0px 8px inset;
+            
+        }
+        
+        #skill{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin: 2rem;
+           justify-content: space-around;
+           padding: 10px;
+        }
+        
+        
+        p{
+            max-width: 600px;
+            margin: auto;
+            font-size: 20px;
+            letter-spacing: 1px;
+            line-height: 35px;
+            font-family: 'Times New Roman', Times, serif;
+        
+        }
+        #a h2{
+            font-variant: small-caps;
+            font-size: 34px;
+            position: relative;
+            width: fit-content;
+            margin: 0 auto;
+            margin-bottom: 20px;
+            
+            }
+            #a h2::after{
+                content: '';
+                background-color: blueviolet;
+                
+             position: absolute;
+             left: 0;
+             bottom:-6px;
+             width:100% ;
+             height:4px ;
+             
+             
+            }
+            p strong{
+                color: blueviolet;
+            }
+            #s h2{
+                font-size: 34px;
+                font-variant: small-caps;
+                 position: relative;
+                width: fit-content;
+                 margin: 0 auto;
+                margin-bottom: 20px;
+            }
+            #s h2::after{
+                content: '';
+                background-color: blueviolet;
+                width: 100%;
+                height: 4px;
+                position: absolute;
+                left: 0;
+                bottom: -6px;
+            
+                
+            }
+            .s{
+                background-color: blueviolet;
+                padding: 15px;
+                border-radius: 20px;
+                
+
+            }
+            .s:hover{
+                transform: scale(1.150);
+                background-color: black;
+                color: whitesmoke;
+                box-shadow: 0px 0px 8px inset;
+            }
+            
+
+
+        #proj{
+            
+            display: grid;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            grid-template-columns: repeat(2,450px);
+            }
+            
+         .pro{
+          margin-top: 20px;
+          background-color: blueviolet;
+           border-radius: 20px;
+             padding: 15px;
+             color: black;
+         }
+         .pro div{
+            color: whitesmoke;
+            font-size: 20px;
+         }
+.pro:hover{
+    transform: scale(1.150);
+                background-color: black;
+                color: whitesmoke;
+                box-shadow: 0px 0px 8px inset;
+}
+#d{
+    font-variant: small-caps;
+            font-size: 34px;
+            position: relative;
+            width: fit-content;
+            margin: 0 auto;
+
+
+}
+#d::after{
+    content: '';
+                background-color: blueviolet;
+                width: 100%;
+                height: 4px;
+                position: absolute;
+                left: 0;
+                bottom: -6px;
+
+}
+#contact h2{
+    font-variant: small-caps;
+            font-size: 34px;
+            position: relative;
+            width: fit-content;
+            
+            margin: 0 auto;   
+}
+ #contact h2::after{
+    content: '';
+                background-color: blueviolet;
+                width: 100%;
+                height: 4px;
+                position: absolute;
+                left: 0;
+                bottom: -6px;
+                
+ }
+ #contact div {
+    margin-top: 20px;
+    }
+    #contact div strong{
+        color: blueviolet;
+    }
+    #contact div:hover{
+        transform: scale(1.150);
+    }
+    footer div{
+        color: rgb(137, 127, 128);
+        padding: 20px;
+    }
+    </style>
+</head>
+
+<body><div id="h">
+    <header> 
+        <H1>My Portfolio</H1>
+        <nav><ul>
+            <li>
+                <a href="#a">ABOUT ME</a>
+            </li>
+            <LI>
+                <a href="#s" >SKILLS</a>
+            </LI>
+            <li>
+                <a href="#d"> PROJECTS</a>            
+            </li>
+            <LI>
+                <a href="#contact">CONTACT</a>
+            </LI>
+        </ul>
+        </nav>
+         </header>
+         </div>
+        <section id="a">
+            <h2>About me</h2>
+            <p>I am <strong>Divya Sai Isanaka</strong> a 2nd-year Computer Science Engineering student aspiring to become a web developer. I enjoy experimenting with UI ideas and turning concepts into interactive web experiences while continuously learning through hands-on projects</p>
+       </section>
+       <section id="s">
+        <h2> My Skills</h2>
+        <div id="skill">
+            <div class="s">HTML</div>
+            <div class="s">CSS</div>
+            <div class="s">UI designing</div>
+       </section>
+       <section >
+        
+        <h2 id="d" > My Projects</h2>
+        <div id="proj">
+        <div class="pro">
+            <div>Project 1</div>
+            <div>Image gallery</div>
+        </div>
+        <div class="pro">
+            <div>Project 2</div>
+            <div>Mini shoping layout</div>
+        </div>
+        <div class="pro">
+            <div>Project 3</div>
+            <div> Calculator using HTML&CSS</div>
+        </div>
+        <div class="pro">
+            <div>Project 4</div>
+            <div> Travel planner</div>
+        </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div>📧<strong>Email:</strong>isanakadivya@gmail.com</div>
+            <div> ☎️<strong>Mobile number:</strong>9989891221</div>
+            <div>🖺<strong>github:</strong>DIVYA-436</div>
+
+        </section>
+        <footer>
+            <div>  © All Rights Reserved.
+</div>
+        </footer>
+
+</body>
+</html>
